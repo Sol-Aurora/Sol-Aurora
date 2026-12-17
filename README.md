@@ -1,29 +1,29 @@
-<img src="./aurora.svg" width="100%" alt="Sol Aurora — Python and C++ under the northern lights">
+<img src="./aurora.webp" width="100%" alt="Sol Aurora">
 
-I write **Python** and **C++**. I’m exploring AI, algorithms, and full-stack development, with a particular interest in how backend decisions shape what people see on screen.
+My interests span **applied AI**, **algorithms**, and **full-stack engineering**. I’m especially interested in how people can verify AI-generated answers against the original source.
 
-### Project sketchbook
+### Project concepts
 
-Three ideas I’d like to prototype, each with a small first experiment.
+**EchoMind** &nbsp; / &nbsp; Speech recognition  
+A local meeting assistant that links each decision in a summary to the exact audio clip behind it.
 
-**01　EchoMind**　`Applied AI`  
-Click a decision in a meeting summary and hear the exact moment it was made. I’d start with one recording, a local transcript, and a web player that jumps to the right timestamp.
+**AuroraGPT** &nbsp; / &nbsp; Language modeling  
+A small Transformer experiment tracking how next-token predictions change across training checkpoints for a fixed prompt.
 
-**02　AuroraGPT**　`Machine learning`  
-Train a tiny Transformer on a collection of short stories. Keep the opening sentence fixed and compare how the next word changes as the model learns.
-
-**03　CS Atlas**　`Algorithms`  
-Watch Dijkstra and A* find a path through the same maze. Step through both searches side by side and count how many cells each visits.
+**CS Atlas** &nbsp; / &nbsp; Algorithm visualization  
+A side-by-side view of Dijkstra’s algorithm and A* on the same graph, comparing search paths, nodes visited, and total cost.
 
 <details>
-<summary>More ideas · Aether, Orbit, SolarKV</summary>
+<summary>Other concepts</summary>
 
-- **Aether** — Replay an AI agent’s tool calls to find the first step where a task went wrong.
-- **Orbit** — Scan a folder of Git repositories and surface unfinished work in one terminal view.
-- **SolarKV** — Build a small cache and compare eviction policies using the same stream of requests.
+- **Aether** — A trace viewer for debugging tool calls in AI agents.
+- **Orbit** — A terminal dashboard for reviewing uncommitted changes across Git repositories.
+- **SolarKV** — A cache simulator for comparing eviction policies on identical request traces.
 
 </details>
 
-### Open source reading list
+### Code worth reading
 
-[whisper.cpp](https://github.com/ggml-org/whisper.cpp) for local speech recognition · [nanoGPT](https://github.com/karpathy/nanoGPT) for the training loop · [Bubble Tea](https://github.com/charmbracelet/bubbletea) for terminal interfaces
+[whisper.cpp](https://github.com/ggml-org/whisper.cpp) · Local speech inference  
+[nanoGPT](https://github.com/karpathy/nanoGPT) · Transformer training in a single script  
+[Bubble Tea](https://github.com/charmbracelet/bubbletea) · Event-driven terminal interfaces
