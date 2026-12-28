@@ -1,27 +1,11 @@
-<img src="./aurora.webp" width="100%" alt="Sol Aurora">
+<img src="./horizon.svg" width="100%" alt="Sol Aurora">
 
-My interests span **applied AI**, **algorithms**, and **full-stack engineering**. I’m especially interested in how people can verify AI-generated answers against the original source.
+When an idea seems obvious, I like to build a small experiment and see where my intuition breaks.
 
-### Selected projects
+## Selected work
 
-**[EchoMind](https://github.com/Sol-Aurora/EchoMind)** · Local speech recognition  
-Review meeting decisions and action items alongside the original audio in a standalone, searchable transcript.
+**[CS Atlas](https://sol-aurora.github.io/CS-Atlas/)** · Compare A* and Dijkstra on one editable map. Demo in Chinese.
 
-**[AuroraGPT](https://github.com/Sol-Aurora/AuroraGPT)** · Language modeling  
-Train a small causal Transformer on CPU and compare next-character probabilities across checkpoints.
+**[AuroraGPT](https://github.com/Sol-Aurora/AuroraGPT)** · Follow one prompt through six checkpoints as a tiny Transformer learns on CPU.
 
-<details>
-<summary>Project concepts</summary>
-
-- **CS Atlas** — Compare the paths explored by Dijkstra’s algorithm and A* on the same graph.
-- **Aether** — A trace viewer for debugging tool calls in AI agents.
-- **Orbit** — A terminal dashboard for reviewing uncommitted changes across Git repositories.
-- **SolarKV** — A cache simulator for comparing eviction policies on identical request traces.
-
-</details>
-
-### Code worth reading
-
-[whisper.cpp](https://github.com/ggml-org/whisper.cpp) · Local speech inference  
-[nanoGPT](https://github.com/karpathy/nanoGPT) · Transformer training in a single script  
-[Bubble Tea](https://github.com/charmbracelet/bubbletea) · Event-driven terminal interfaces
+**[EchoMind](https://github.com/Sol-Aurora/EchoMind)** · Jump from a meeting note to the original audio.
